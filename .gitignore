@@ -1,0 +1,56 @@
+# Build products, caches and local editor state
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Build/
+
+# IDE and generated project files
+.vs/
+.idea/
+.vscode/
+*.sln
+*.slnx
+*.sln.DotSettings.user
+*.VC.db
+*.opensdf
+*.opendb
+*.sdf
+*.suo
+
+# Content: the game's own folder and the translation.
+# Marketplace packs are not part of the repository, and neither are the game map and the assets that contain parts of them.
+Content/*
+!Content/Evac/
+!Content/Localization/
+Content/Evac/Helicopter_IFly2/
+Content/Evac/Animation/Pistol/
+Content/Evac/Animation/Shotgun/
+Content/Evac/Animation/Tool/
+Content/Evac/Animation/A_Push_Grip.uasset
+Content/Evac/Animation/A_Car_Refuel.uasset
+Content/Evac/Equipment/Meshes/SM_Pistol.uasset
+Content/Evac/Equipment/Meshes/SM_Shotgun.uasset
+Content/Evac/Environment/SM_Barrel_Fuel_Closed.uasset
+Content/Evac/Environment/SM_StreetLight_Slim.uasset
+Content/Evac/Environment/SM_GatePanel.uasset
+Content/Evac/Environment/SM_Trolley_Loaded.uasset
+Content/Evac/Environment/SM_Block_Cracked.uasset
+Content/Evac/Environment/GC_Block_Cracked.uasset
+Content/Evac/Maps/L_Evac.umap
+Content/Evac/Maps/L_Evac_Street.umap
+Content/Evac/Maps/L_Evac_Yard.umap
+Content/Evac/Maps/Yard/SM_YardGround.uasset
+Content/Evac/Effects/Blood/
+Content/Evac/Effects/Trail/
+Content/Evac/Materials/Road/
+Content/Evac/Materials/MI_Road_Dry.uasset
+Content/Evac/Materials/MI_SiteGround_Dry.uasset
+Content/Evac/Materials/MI_BlockoutConcrete.uasset
+Content/Evac/Materials/MI_Clouds_Overcast.uasset
+Content/Evac/Materials/MI_SurvivalEye.uasset
+Content/Evac/Materials/MM_SurvivalEye.uasset
+Content/Evac/Vehicles/M_Minigun_Hot.uasset
+Content/Evac/Audio/SC_MenuMusic.uasset
+Content/Evac/Audio/Weapon/
+Content/Evac/Menu/Poses/

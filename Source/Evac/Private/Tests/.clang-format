@@ -1,0 +1,3 @@
+# The chains of the network tests read better as they are written.
+DisableFormat: true
+SortIncludes: Never

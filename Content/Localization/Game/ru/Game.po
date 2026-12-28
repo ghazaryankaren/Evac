@@ -1,0 +1,1828 @@
+﻿# Game Russian translation.
+# Fill out your copyright notice in the Description page of Project Settings.
+# 
+msgid ""
+msgstr ""
+"Project-Id-Version: Game\n"
+"POT-Creation-Date: 2026-12-28 11:54\n"
+"PO-Revision-Date: 2026-12-28 11:54\n"
+"Language-Team: \n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#. Key:	Survivor.Arberry
+#. SourceLocation:	/Game/Evac/Localization/ST_Characters.ST_Characters
+#: /Game/Evac/Localization/ST_Characters.ST_Characters
+msgctxt "ST_Characters,Survivor.Arberry"
+msgid "Aaron"
+msgstr "Аарон"
+
+#. Key:	Survivor.Sarah
+#. SourceLocation:	/Game/Evac/Localization/ST_Characters.ST_Characters
+#: /Game/Evac/Localization/ST_Characters.ST_Characters
+msgctxt "ST_Characters,Survivor.Sarah"
+msgid "Sarah"
+msgstr "Сара"
+
+#. Key:	Action.Drive
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Action.Drive"
+msgid "Drive"
+msgstr "За руль"
+
+#. Key:	Action.FillTank
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Action.FillTank"
+msgid "Fill the tank"
+msgstr "Залить бензин"
+
+#. Key:	Action.FlipVehicle
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Action.FlipVehicle"
+msgid "Flip the car"
+msgstr "Поставить машину на колёса"
+
+#. Key:	Action.GetOut
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Action.GetOut"
+msgid "Get out"
+msgstr "Выйти"
+
+#. Key:	Action.Open
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Action.Open"
+msgid "Open"
+msgstr "Открыть"
+
+#. Key:	Action.PickUp
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Action.PickUp"
+msgid "Pick up"
+msgstr "Взять"
+
+#. Key:	Action.Push
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Action.Push"
+msgid "Push"
+msgstr "Толкать"
+
+#. Key:	Action.Radio
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Action.Radio"
+msgid "Call the helicopter"
+msgstr "Вызвать вертолёт"
+
+#. Key:	Action.Revive
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Action.Revive"
+msgid "Revive"
+msgstr "Поднять"
+
+#. Key:	Action.Ride
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Action.Ride"
+msgid "Get in"
+msgstr "Сесть"
+
+#. Key:	Action.TakeAmmo
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Action.TakeAmmo"
+msgid "Take ammo"
+msgstr "Взять патроны"
+
+#. Key:	Ammo.Other
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Ammo.Other"
+msgid "Rounds"
+msgstr "Патроны"
+
+#. Key:	Ammo.Pistol
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Ammo.Pistol"
+msgid "Pistol rounds"
+msgstr "Патроны для пистолета"
+
+#. Key:	Ammo.Rifle
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Ammo.Rifle"
+msgid "Rifle rounds"
+msgstr "Патроны для автомата"
+
+#. Key:	Ammo.Shells
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Ammo.Shells"
+msgid "Shells"
+msgstr "Патроны для дробовика"
+
+#. Key:	Compass.E
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Compass.E"
+msgid "E"
+msgstr "В"
+
+#. Key:	Compass.N
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Compass.N"
+msgid "N"
+msgstr "С"
+
+#. Key:	Compass.NE
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Compass.NE"
+msgid "NE"
+msgstr "СВ"
+
+#. Key:	Compass.NW
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Compass.NW"
+msgid "NW"
+msgstr "СЗ"
+
+#. Key:	Compass.S
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Compass.S"
+msgid "S"
+msgstr "Ю"
+
+#. Key:	Compass.SE
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Compass.SE"
+msgid "SE"
+msgstr "ЮВ"
+
+#. Key:	Compass.SW
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Compass.SW"
+msgid "SW"
+msgstr "ЮЗ"
+
+#. Key:	Compass.W
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Compass.W"
+msgid "W"
+msgstr "З"
+
+#. Key:	Done.Armed
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Done.Armed"
+msgid "Armed"
+msgstr "Вы вооружены"
+
+#. Key:	Done.Exit
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Done.Exit"
+msgid "The way out is clear"
+msgstr "Выезд свободен"
+
+#. Key:	Done.Fence
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Done.Fence"
+msgid "Fence down"
+msgstr "Забор снесён"
+
+#. Key:	Done.Fuel
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Done.Fuel"
+msgid "Fuel found"
+msgstr "Бензин найден"
+
+#. Key:	Done.Gate
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Done.Gate"
+msgid "Gate open"
+msgstr "Ворота открыты"
+
+#. Key:	Done.Keys
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Done.Keys"
+msgid "Car keys found"
+msgstr "Ключи от машины найдены"
+
+#. Key:	Done.Locked
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Done.Locked"
+msgid "The pickup is locked"
+msgstr "Пикап заперт"
+
+#. Key:	Done.NoFuel
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Done.NoFuel"
+msgid "The tank is empty"
+msgstr "Бак пуст"
+
+#. Key:	Done.Radio
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Done.Radio"
+msgid "Helicopter called"
+msgstr "Вертолёт вызван"
+
+#. Key:	Done.Shelter
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Done.Shelter"
+msgid "Out of the shelter"
+msgstr "Вы вышли из убежища"
+
+#. Key:	Done.Tank
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Done.Tank"
+msgid "Tank full"
+msgstr "Бак полон"
+
+#. Key:	Hint.Back
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Hint.Back"
+msgid "Back"
+msgstr "Назад"
+
+#. Key:	Hint.BackToGame
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Hint.BackToGame"
+msgid "Back to the game"
+msgstr "Назад в игру"
+
+#. Key:	Hint.Cancel
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Hint.Cancel"
+msgid "Cancel"
+msgstr "Отмена"
+
+#. Key:	Hint.Change
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Hint.Change"
+msgid "Change"
+msgstr "Изменить"
+
+#. Key:	Hint.Confirm
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Hint.Confirm"
+msgid "Confirm"
+msgstr "Готово"
+
+#. Key:	Hint.Navigate
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Hint.Navigate"
+msgid "Navigate"
+msgstr "Выбор"
+
+#. Key:	Hint.Select
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Hint.Select"
+msgid "Select"
+msgstr "Выбрать"
+
+#. Key:	HUD.BeingLifted
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,HUD.BeingLifted"
+msgid "Your teammate is lifting you"
+msgstr "Напарник вас поднимает"
+
+#. Key:	HUD.BeingLiftedHint
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,HUD.BeingLiftedHint"
+msgid "Your teammate is lifting you"
+msgstr "Напарник вас поднимает"
+
+#. Key:	HUD.Crouch
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,HUD.Crouch"
+msgid "Crouch"
+msgstr "Присесть"
+
+#. Key:	HUD.Dodge
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,HUD.Dodge"
+msgid "Dodge"
+msgstr "Перекат"
+
+#. Key:	HUD.Down
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,HUD.Down"
+msgid "Down"
+msgstr "Лежит"
+
+#. Key:	HUD.DownHint
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,HUD.DownHint"
+msgid "Wait for your teammate"
+msgstr "Ждите напарника"
+
+#. Key:	HUD.DownTitle
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,HUD.DownTitle"
+msgid "You are down"
+msgstr "Вы ранены"
+
+#. Key:	HUD.FuelLevel
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,HUD.FuelLevel"
+msgid "Fuel level"
+msgstr "Уровень топлива"
+
+#. Key:	HUD.GetToHelicopter
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,HUD.GetToHelicopter"
+msgid "Get in the helicopter"
+msgstr "Садитесь в вертолёт"
+
+#. Key:	HUD.GrenadeCooldown
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,HUD.GrenadeCooldown"
+msgid "Grenade {Seconds}"
+msgstr "Граната {Seconds}"
+
+#. Key:	HUD.GrenadeReady
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,HUD.GrenadeReady"
+msgid "Grenade ready"
+msgstr "Граната готова"
+
+#. Key:	HUD.HoldDone
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,HUD.HoldDone"
+msgid "The helicopter is here"
+msgstr "Вертолёт на месте"
+
+#. Key:	HUD.HoldLabel
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,HUD.HoldLabel"
+msgid "Hold"
+msgstr "Держать"
+
+#. Key:	HUD.HoldObjective
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,HUD.HoldObjective"
+msgid "Hold the landing zone"
+msgstr "Удержите площадку"
+
+#. Key:	HUD.HoldTimer
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,HUD.HoldTimer"
+msgid "Helicopter in {Seconds}"
+msgstr "Вертолёт через {Seconds}"
+
+#. Key:	HUD.HoldTimerCaption
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,HUD.HoldTimerCaption"
+msgid "Helicopter in"
+msgstr "Вертолёт через"
+
+#. Key:	HUD.Inventory
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,HUD.Inventory"
+msgid "Inventory"
+msgstr "Инвентарь"
+
+#. Key:	HUD.Kmh
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,HUD.Kmh"
+msgid "km/h"
+msgstr "км/ч"
+
+#. Key:	HUD.Lean
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,HUD.Lean"
+msgid "Lean"
+msgstr "Выглянуть"
+
+#. Key:	HUD.LiftTeammate
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,HUD.LiftTeammate"
+msgid "Lift your teammate"
+msgstr "Поднимите напарника"
+
+#. Key:	HUD.MarkerFuelCap
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,HUD.MarkerFuelCap"
+msgid "Fuel cap"
+msgstr "Бензобак"
+
+#. Key:	HUD.MarkerHelicopter
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,HUD.MarkerHelicopter"
+msgid "Helicopter"
+msgstr "Вертолёт"
+
+#. Key:	HUD.Objective
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,HUD.Objective"
+msgid "Objective"
+msgstr "Задача"
+
+#. Key:	HUD.Pause
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,HUD.Pause"
+msgid "Pause"
+msgstr "Пауза"
+
+#. Key:	HUD.PointerHint
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,HUD.PointerHint"
+msgid "Cursor"
+msgstr "Курсор"
+
+#. Key:	HUD.PressLabel
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,HUD.PressLabel"
+msgid "Press"
+msgstr "Нажать"
+
+#. Key:	HUD.Reload
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,HUD.Reload"
+msgid "Reload"
+msgstr "Перезарядка"
+
+#. Key:	HUD.ReturnToPad
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,HUD.ReturnToPad"
+msgid "Return to the landing zone"
+msgstr "Вернитесь на площадку"
+
+#. Key:	HUD.ShootBarrel
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,HUD.ShootBarrel"
+msgid "Shoot the barrel"
+msgstr "Стреляйте в бочку"
+
+#. Key:	HUD.TankEmpty
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,HUD.TankEmpty"
+msgid "Empty"
+msgstr "Пусто"
+
+#. Key:	HUD.TankFull
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,HUD.TankFull"
+msgid "Full"
+msgstr "Полный"
+
+#. Key:	HUD.TeammateDown
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,HUD.TeammateDown"
+msgid "Teammate down"
+msgstr "Напарник ранен"
+
+#. Key:	HUD.TeammateDownName
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,HUD.TeammateDownName"
+msgid "{0} is down"
+msgstr "{0}: нужна помощь"
+
+#. Key:	HUD.WaitTeammate
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,HUD.WaitTeammate"
+msgid "Wait for your teammate"
+msgstr "Ждите напарника"
+
+#. Key:	HUD.WaveWarning
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,HUD.WaveWarning"
+msgid "Enemies from the {Direction}"
+msgstr "Враги с {Direction}"
+
+#. Key:	Inventory.Ammunition
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Inventory.Ammunition"
+msgid "Ammunition"
+msgstr "Боеприпасы"
+
+#. Key:	Inventory.CancelSwap
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Inventory.CancelSwap"
+msgid "Cancel swap"
+msgstr "Отменить"
+
+#. Key:	Inventory.Drop
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Inventory.Drop"
+msgid "Drop"
+msgstr "Бросить"
+
+#. Key:	Inventory.Empty
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Inventory.Empty"
+msgid "Empty"
+msgstr "Пусто"
+
+#. Key:	Inventory.HintPick
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Inventory.HintPick"
+msgid "Press a weapon, then another place to swap them"
+msgstr "Нажмите на оружие, затем на другое место, чтобы поменять их"
+
+#. Key:	Inventory.HintPlace
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Inventory.HintPlace"
+msgid "Now press the place it goes to"
+msgstr "Теперь нажмите на место, куда его положить"
+
+#. Key:	Inventory.InHand
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Inventory.InHand"
+msgid "In hand"
+msgstr "В руках"
+
+#. Key:	Inventory.LoadedReserve
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Inventory.LoadedReserve"
+msgid "Loaded / reserve"
+msgstr "Заряжено / запас"
+
+#. Key:	Inventory.Magazine
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Inventory.Magazine"
+msgid "{Ammo} / {Max}"
+msgstr "{Ammo} / {Max}"
+
+#. Key:	Inventory.Move
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Inventory.Move"
+msgid "Move"
+msgstr "Переставить"
+
+#. Key:	Inventory.NoAmmo
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Inventory.NoAmmo"
+msgid "No firearms, no ammo"
+msgstr "Патронов нет"
+
+#. Key:	Inventory.Owner
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Inventory.Owner"
+msgid "{0} / Equipment"
+msgstr "{0} / Снаряжение"
+
+#. Key:	Inventory.Primary
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Inventory.Primary"
+msgid "Primary"
+msgstr "Основное"
+
+#. Key:	Inventory.PutAway
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Inventory.PutAway"
+msgid "Put away"
+msgstr "Убрать"
+
+#. Key:	Inventory.QuickSlot
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Inventory.QuickSlot"
+msgid "Quick slot {0}"
+msgstr "Место {0}"
+
+#. Key:	Inventory.QuickSlots
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Inventory.QuickSlots"
+msgid "Quick slots"
+msgstr "Быстрый доступ"
+
+#. Key:	Inventory.Sidearm
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Inventory.Sidearm"
+msgid "Sidearm"
+msgstr "Запасное"
+
+#. Key:	Inventory.Spare
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Inventory.Spare"
+msgid "{Name}: {Ammo} / {Max}"
+msgstr "{Name}: {Ammo} / {Max}"
+
+#. Key:	Inventory.Swap
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Inventory.Swap"
+msgid "Swap"
+msgstr "Поменять"
+
+#. Key:	Inventory.Take
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Inventory.Take"
+msgid "Take in hand"
+msgstr "Взять в руки"
+
+#. Key:	Inventory.Tool
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Inventory.Tool"
+msgid "Tool"
+msgstr "Инструмент"
+
+#. Key:	Join.ByAddress
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Join.ByAddress"
+msgid "By address"
+msgstr "По адресу"
+
+#. Key:	Join.Lan
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Join.Lan"
+msgid "Local network"
+msgstr "Локальная сеть"
+
+#. Key:	Join.Multiplayer
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Join.Multiplayer"
+msgid "Multiplayer"
+msgstr "Сетевая игра"
+
+#. Key:	Join.Refresh
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Join.Refresh"
+msgid "Refresh"
+msgstr "Обновить"
+
+#. Key:	Loading.Brief
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Loading.Brief"
+msgid "After the disaster mercenaries hold this district and shoot on sight. You and your partner are the last two survivors here. The last flight out leaves today: take a weapon, break through the checkpoint in the pickup and call the helicopter."
+msgstr "После катастрофы район держат наёмники, они стреляют без предупреждения. Вы с напарником последние выжившие здесь. Последний рейс уходит сегодня: возьмите оружие, прорвитесь на пикапе через блокпост и вызовите вертолёт."
+
+#. Key:	Loading.Continue
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Loading.Continue"
+msgid "Continue"
+msgstr "Продолжить"
+
+#. Key:	Loading.District
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Loading.District"
+msgid "Loading district"
+msgstr "Загрузка района"
+
+#. Key:	Loading.Place1
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Loading.Place1"
+msgid "Motor pool"
+msgstr "Автопарк"
+
+#. Key:	Loading.Place2
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Loading.Place2"
+msgid "Checkpoint"
+msgstr "Блокпост"
+
+#. Key:	Loading.Place3
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Loading.Place3"
+msgid "Landing zone"
+msgstr "Площадка"
+
+#. Key:	Loading.Ready
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Loading.Ready"
+msgid "Squad ready"
+msgstr "Группа готова"
+
+#. Key:	Loading.Route
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Loading.Route"
+msgid "Mapping route"
+msgstr "Прокладка маршрута"
+
+#. Key:	Loading.Shaders
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Loading.Shaders"
+msgid "Preparing shaders: next time it will be faster"
+msgstr "Подготовка шейдеров: в следующий раз будет быстрее"
+
+#. Key:	Loading.Squad
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Loading.Squad"
+msgid "Preparing squad"
+msgstr "Подготовка группы"
+
+#. Key:	Lobby.Free
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Lobby.Free"
+msgid "Free. Bot if nobody picks"
+msgstr "Свободно. Иначе играет бот"
+
+#. Key:	Lobby.Guest
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Lobby.Guest"
+msgid "Connected session"
+msgstr "Вы подключены"
+
+#. Key:	Lobby.Host
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Lobby.Host"
+msgid "Host a game"
+msgstr "Создать игру"
+
+#. Key:	Lobby.PlayedBy
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Lobby.PlayedBy"
+msgid "Played by {0}"
+msgstr "Играет {0}"
+
+#. Key:	Lobby.Survivors
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Lobby.Survivors"
+msgid "Survivors"
+msgstr "Выжившие"
+
+#. Key:	Lobby.Title
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Lobby.Title"
+msgid "Squad lobby"
+msgstr "Сбор группы"
+
+#. Key:	Marker.Door
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Marker.Door"
+msgid "Door"
+msgstr "Дверь"
+
+#. Key:	Marker.Fence
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Marker.Fence"
+msgid "Fence"
+msgstr "Забор"
+
+#. Key:	Marker.GasCan
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Marker.GasCan"
+msgid "Gas can"
+msgstr "Канистра"
+
+#. Key:	Marker.Gate
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Marker.Gate"
+msgid "Gate"
+msgstr "Ворота"
+
+#. Key:	Marker.Keys
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Marker.Keys"
+msgid "Keys"
+msgstr "Ключи"
+
+#. Key:	Marker.Pickup
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Marker.Pickup"
+msgid "Pickup"
+msgstr "Пикап"
+
+#. Key:	Marker.Radio
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Marker.Radio"
+msgid "Radio"
+msgstr "Рация"
+
+#. Key:	Marker.Trolley
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Marker.Trolley"
+msgid "Trolley"
+msgstr "Тележка"
+
+#. Key:	Marker.Weapons
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Marker.Weapons"
+msgid "Weapons"
+msgstr "Оружие"
+
+#. Key:	Menu.DefaultName
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Menu.DefaultName"
+msgid "Survivor"
+msgstr "Выживший"
+
+#. Key:	Menu.Join
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Menu.Join"
+msgid "Join a game"
+msgstr "Войти в игру"
+
+#. Key:	Menu.Loading
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Menu.Loading"
+msgid "Loading"
+msgstr "Загрузка"
+
+#. Key:	Menu.LocalPlayer
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Menu.LocalPlayer"
+msgid "Local player"
+msgstr "Локальный игрок"
+
+#. Key:	Notice.AudioMuted
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Notice.AudioMuted"
+msgid "Audio muted"
+msgstr "Звук выключен"
+
+#. Key:	Notice.AudioOn
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Notice.AudioOn"
+msgid "Audio on"
+msgstr "Звук включён"
+
+#. Key:	Objective.CallHelicopter
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Objective.CallHelicopter"
+msgid "Call the helicopter on the radio"
+msgstr "Вызовите вертолёт по рации"
+
+#. Key:	Objective.ClearExit
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Objective.ClearExit"
+msgid "Push the trolley: the keys are under it"
+msgstr "Откатите тележку: под ней ключи"
+
+#. Key:	Objective.Drive
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Objective.Drive"
+msgid "Get behind the wheel"
+msgstr "Садитесь за руль"
+
+#. Key:	Objective.FillTank
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Objective.FillTank"
+msgid "Fill the tank"
+msgstr "Залить бензин"
+
+#. Key:	Objective.FindFuel
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Objective.FindFuel"
+msgid "Find fuel for the pickup"
+msgstr "Найдите бензин для пикапа"
+
+#. Key:	Objective.FindVehicle
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Objective.FindVehicle"
+msgid "Find a vehicle in the garage"
+msgstr "Найдите машину в гараже"
+
+#. Key:	Objective.OpenGate
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Objective.OpenGate"
+msgid "Open the checkpoint's gate"
+msgstr "Откройте ворота блокпоста"
+
+#. Key:	Objective.RamFence
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Objective.RamFence"
+msgid "Ram through the fence"
+msgstr "Протараньте забор"
+
+#. Key:	Objective.ShelterOut
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Objective.ShelterOut"
+msgid "Get out of the shelter"
+msgstr "Выберитесь из убежища"
+
+#. Key:	Objective.TakeKeys
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Objective.TakeKeys"
+msgid "Take the car keys"
+msgstr "Возьмите ключи от машины"
+
+#. Key:	Objective.TakeWeapon
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Objective.TakeWeapon"
+msgid "Take a weapon"
+msgstr "Возьмите оружие"
+
+#. Key:	Option.AntiAliasing
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Option.AntiAliasing"
+msgid "Anti-aliasing"
+msgstr "Сглаживание"
+
+#. Key:	Option.Auto
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Option.Auto"
+msgid "Auto"
+msgstr "Авто"
+
+#. Key:	Option.Custom
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Option.Custom"
+msgid "Custom"
+msgstr "Своё"
+
+#. Key:	Option.Effects
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Option.Effects"
+msgid "Effects"
+msgstr "Эффекты"
+
+#. Key:	Option.Epic
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Option.Epic"
+msgid "Epic"
+msgstr "Максимальное"
+
+#. Key:	Option.Foliage
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Option.Foliage"
+msgid "Foliage"
+msgstr "Растительность"
+
+#. Key:	Option.FrameLimit
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Option.FrameLimit"
+msgid "Frame limit"
+msgstr "Предел кадров"
+
+#. Key:	Option.GamepadLabels
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Option.GamepadLabels"
+msgid "Gamepad buttons"
+msgstr "Кнопки геймпада"
+
+#. Key:	Option.High
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Option.High"
+msgid "High"
+msgstr "Высокое"
+
+#. Key:	Option.Language
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Option.Language"
+msgid "Language"
+msgstr "Язык"
+
+#. Key:	Option.LargeHUD
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Option.LargeHUD"
+msgid "Large HUD"
+msgstr "Крупный интерфейс"
+
+#. Key:	Option.Lighting
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Option.Lighting"
+msgid "Lighting"
+msgstr "Освещение"
+
+#. Key:	Option.Low
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Option.Low"
+msgid "Low"
+msgstr "Низкое"
+
+#. Key:	Option.Medium
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Option.Medium"
+msgid "Medium"
+msgstr "Среднее"
+
+#. Key:	Option.MotionBlur
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Option.MotionBlur"
+msgid "Motion blur"
+msgstr "Размытие в движении"
+
+#. Key:	Option.Off
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Option.Off"
+msgid "Off"
+msgstr "Выкл."
+
+#. Key:	Option.On
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Option.On"
+msgid "On"
+msgstr "Вкл."
+
+#. Key:	Option.Quality
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Option.Quality"
+msgid "Overall quality"
+msgstr "Общее качество"
+
+#. Key:	Option.Reflections
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Option.Reflections"
+msgid "Reflections"
+msgstr "Отражения"
+
+#. Key:	Option.RenderScale
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Option.RenderScale"
+msgid "Render scale"
+msgstr "Масштаб рендера"
+
+#. Key:	Option.Shadows
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Option.Shadows"
+msgid "Shadows"
+msgstr "Тени"
+
+#. Key:	Option.Textures
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Option.Textures"
+msgid "Textures"
+msgstr "Текстуры"
+
+#. Key:	Option.Unlimited
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Option.Unlimited"
+msgid "No limit"
+msgstr "Без предела"
+
+#. Key:	Option.ViewDistance
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Option.ViewDistance"
+msgid "View distance"
+msgstr "Дальность прорисовки"
+
+#. Key:	Option.VSync
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Option.VSync"
+msgid "Vertical sync"
+msgstr "Вертикальная синхронизация"
+
+#. Key:	Pause.Note
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Pause.Note"
+msgid "The game goes on: it is played over the network."
+msgstr "Игра продолжается: она идёт по сети."
+
+#. Key:	Pause.NoteAlone
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Pause.NoteAlone"
+msgid "The game stands still until you come back."
+msgstr "Игра стоит, пока вы не вернётесь."
+
+#. Key:	Pause.Title
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Pause.Title"
+msgid "Paused"
+msgstr "Пауза"
+
+#. Key:	Place.Name
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Place.Name"
+msgid "Industrial district"
+msgstr "Промышленный район"
+
+#. Key:	Place.Sector
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Place.Sector"
+msgid "Sector 07"
+msgstr "Сектор 07"
+
+#. Key:	Prompt.AmmoFull
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Prompt.AmmoFull"
+msgid "Ammo full"
+msgstr "Патронов полный запас"
+
+#. Key:	Prompt.LockedNoKeys
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Prompt.LockedNoKeys"
+msgid "Locked: find the keys"
+msgstr "Заперто: найдите ключи"
+
+#. Key:	Prompt.LockedOther
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Prompt.LockedOther"
+msgid "Locked: {Name} has the keys"
+msgstr "Заперто: ключи у {Name}"
+
+#. Key:	Prompt.SwapWeapon
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Prompt.SwapWeapon"
+msgid "Swap {Old} for {New}"
+msgstr "Сменить: {Old} на {New}"
+
+#. Key:	Prompt.TakeKeys
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Prompt.TakeKeys"
+msgid "Take the keys"
+msgstr "Взять ключи"
+
+#. Key:	Quit.Note
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Quit.Note"
+msgid "Your name and settings are kept on this computer."
+msgstr "Имя и настройки сохраняются на этом компьютере."
+
+#. Key:	Quit.Title
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Quit.Title"
+msgid "Quit game?"
+msgstr "Выйти из игры?"
+
+#. Key:	Results.AccuracyLabel
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Results.AccuracyLabel"
+msgid "Accuracy"
+msgstr "Меткость"
+
+#. Key:	Results.Caption
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Results.Caption"
+msgid "Mission complete"
+msgstr "Задание выполнено"
+
+#. Key:	Results.FallsLabel
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Results.FallsLabel"
+msgid "Times down"
+msgstr "Падений"
+
+#. Key:	Results.KillsLabel
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Results.KillsLabel"
+msgid "Kills"
+msgstr "Убито"
+
+#. Key:	Results.LiftsLabel
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Results.LiftsLabel"
+msgid "Revives"
+msgstr "Поднято"
+
+#. Key:	Results.Title
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Results.Title"
+msgid "Evacuated"
+msgstr "Эвакуированы"
+
+#. Key:	Settings.Controls
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Settings.Controls"
+msgid "Controls and sound"
+msgstr "Управление и звук"
+
+#. Key:	Settings.Done
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Settings.Done"
+msgid "Done"
+msgstr "Готово"
+
+#. Key:	Settings.Graphics
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Settings.Graphics"
+msgid "Graphics"
+msgstr "Графика"
+
+#. Key:	Settings.Preferences
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Settings.Preferences"
+msgid "Preferences"
+msgstr "Параметры"
+
+#. Key:	Settings.Resolution
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Settings.Resolution"
+msgid "Resolution"
+msgstr "Разрешение"
+
+#. Key:	Settings.Screen
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Settings.Screen"
+msgid "Screen"
+msgstr "Экран"
+
+#. Key:	Settings.Title
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Settings.Title"
+msgid "Settings"
+msgstr "Настройки"
+
+#. Key:	Settings.Window
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Settings.Window"
+msgid "Window"
+msgstr "Окно"
+
+#. Key:	Tag.Bot
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Tag.Bot"
+msgid "Bot"
+msgstr "Бот"
+
+#. Key:	Tag.Host
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Tag.Host"
+msgid "Host"
+msgstr "Хозяин"
+
+#. Key:	Tag.Ready
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Tag.Ready"
+msgid "Ready"
+msgstr "Готов"
+
+#. Key:	Tag.You
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Tag.You"
+msgid "You"
+msgstr "Вы"
+
+#. Key:	Vehicle.NoFuel
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Vehicle.NoFuel"
+msgid "No fuel. Find a gas can to fill the tank."
+msgstr "Нет бензина. Найдите канистру, чтобы заправиться."
+
+#. Key:	Vehicle.NoRoomToGetOut
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Vehicle.NoRoomToGetOut"
+msgid "No room to get out"
+msgstr "Здесь не выйти: нет места"
+
+#. Key:	Vehicle.StopToGetOut
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Vehicle.StopToGetOut"
+msgid "Stop to get out"
+msgstr "Остановитесь, чтобы выйти"
+
+#. Key:	Wave.East
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Wave.East"
+msgid "east"
+msgstr "востока"
+
+#. Key:	Wave.North
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Wave.North"
+msgid "north"
+msgstr "севера"
+
+#. Key:	Wave.West
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Wave.West"
+msgid "west"
+msgstr "запада"
+
+#. Key:	Weapon.AdjustableWrench
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Weapon.AdjustableWrench"
+msgid "Adjustable wrench"
+msgstr "Разводной ключ"
+
+#. Key:	Weapon.AK
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Weapon.AK"
+msgid "AK"
+msgstr "АК"
+
+#. Key:	Weapon.Hammer
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Weapon.Hammer"
+msgid "Hammer"
+msgstr "Молоток"
+
+#. Key:	Weapon.PipeWrench
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Weapon.PipeWrench"
+msgid "Pipe wrench"
+msgstr "Трубный ключ"
+
+#. Key:	Weapon.Pistol
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Weapon.Pistol"
+msgid "Pistol"
+msgstr "Пистолет"
+
+#. Key:	Weapon.Shotgun
+#. SourceLocation:	/Game/Evac/Localization/ST_UI.ST_UI
+#: /Game/Evac/Localization/ST_UI.ST_UI
+msgctxt "ST_UI,Weapon.Shotgun"
+msgid "Shotgun"
+msgstr "Дробовик"
+
+#. Key:	AddressHint
+#. SourceLocation:	/Game/Evac/UI/Widgets/WBP_Join.WBP_Join_C:WidgetTree.AddressBox.HintText
+#: /Game/Evac/UI/Widgets/WBP_Join.WBP_Join_C:WidgetTree.AddressBox.HintText
+msgctxt "EvacUI,AddressHint"
+msgid "192.168.1.20"
+msgstr "192.168.1.20"
+
+#. Key:	JoinFailed
+#. SourceLocation:	Source/Evac/Private/Online/EvacSessionSubsystem.cpp(210)
+#: Source/Evac/Private/Online/EvacSessionSubsystem.cpp(210)
+msgctxt "EvacSession,JoinFailed"
+msgid "Could not join that game."
+msgstr "Не удалось войти в эту игру."
+
+#. Key:	BadAddress
+#. SourceLocation:	Source/Evac/Private/Online/EvacSessionSubsystem.cpp(274)
+#: Source/Evac/Private/Online/EvacSessionSubsystem.cpp(274)
+msgctxt "EvacSession,BadAddress"
+msgid "This does not look like an address. Example: 192.168.1.20"
+msgstr "Это не похоже на адрес. Пример: 192.168.1.20"
+
+#. Key:	NoAddress
+#. SourceLocation:	Source/Evac/Private/Online/EvacSessionSubsystem.cpp(277)
+#: Source/Evac/Private/Online/EvacSessionSubsystem.cpp(277)
+msgctxt "EvacSession,NoAddress"
+msgid "Type the address of the game first."
+msgstr "Сначала введите адрес игры."
+
+#. Key:	ConnectionLost
+#. SourceLocation:	Source/Evac/Private/Online/EvacSessionSubsystem.cpp(34)
+#: Source/Evac/Private/Online/EvacSessionSubsystem.cpp(34)
+msgctxt "EvacSession,ConnectionLost"
+msgid "The connection to the game was lost: the host left or the network failed."
+msgstr "Связь с игрой потеряна: хозяин вышел или пропала сеть."
+
+#. Key:	GameFull
+#. SourceLocation:	Source/Evac/Private/Online/EvacSessionSubsystem.cpp(373)
+#: Source/Evac/Private/Online/EvacSessionSubsystem.cpp(373)
+msgctxt "EvacSession,GameFull"
+msgid "That game is full."
+msgstr "В этой игре уже нет мест."
+
+#. Key:	KeyEnter
+#. SourceLocation:	Source/Evac/Private/UI/Common/EvacHintButtonWidget.cpp(37)
+#: Source/Evac/Private/UI/Common/EvacHintButtonWidget.cpp(37)
+msgctxt "EvacMenu,KeyEnter"
+msgid "Enter"
+msgstr "Enter"
+
+#. Key:	KeyEsc
+#. SourceLocation:	Source/Evac/Private/UI/Common/EvacHintButtonWidget.cpp(41)
+#: Source/Evac/Private/UI/Common/EvacHintButtonWidget.cpp(41)
+msgctxt "EvacMenu,KeyEsc"
+msgid "Esc"
+msgstr "Esc"
+
+#. Key:	PingMs
+#. SourceLocation:	Source/Evac/Private/UI/Frontend/EvacGameEntryWidget.cpp(33)
+#: Source/Evac/Private/UI/Frontend/EvacGameEntryWidget.cpp(33)
+msgctxt "EvacMenu,PingMs"
+msgid "{0} ms"
+msgstr "{0} мс"
+
+#. Key:	Joining
+#. SourceLocation:	Source/Evac/Private/UI/Frontend/EvacJoinScreenWidget.cpp(147)
+#: Source/Evac/Private/UI/Frontend/EvacJoinScreenWidget.cpp(147)
+msgctxt "EvacMenu,Joining"
+msgid "Joining..."
+msgstr "Подключение..."
+
+#. Key:	Looking
+#. SourceLocation:	Source/Evac/Private/UI/Frontend/EvacJoinScreenWidget.cpp(174)
+#: Source/Evac/Private/UI/Frontend/EvacJoinScreenWidget.cpp(174)
+msgctxt "EvacMenu,Looking"
+msgid "Looking for games..."
+msgstr "Поиск игр..."
+
+#. Key:	SearchFailed
+#. SourceLocation:	Source/Evac/Private/UI/Frontend/EvacJoinScreenWidget.cpp(224)
+#: Source/Evac/Private/UI/Frontend/EvacJoinScreenWidget.cpp(224)
+msgctxt "EvacMenu,SearchFailed"
+msgid "The search failed. Try again."
+msgstr "Поиск не удался. Попробуйте ещё раз."
+
+#. Key:	NoGames
+#. SourceLocation:	Source/Evac/Private/UI/Frontend/EvacJoinScreenWidget.cpp(225)
+#: Source/Evac/Private/UI/Frontend/EvacJoinScreenWidget.cpp(225)
+msgctxt "EvacMenu,NoGames"
+msgid "No games found"
+msgstr "Игр не найдено"
+
+#. Key:	Join
+#. SourceLocation:	Source/Evac/Private/UI/Frontend/EvacJoinScreenWidget.cpp(38)
+#: Source/Evac/Private/UI/Frontend/EvacJoinScreenWidget.cpp(38)
+msgctxt "EvacMenu,Join"
+msgid "Join"
+msgstr "Войти"
+
+#. Key:	GetReady
+#. SourceLocation:	Source/Evac/Private/UI/Frontend/EvacLobbyScreenWidget.cpp(29)
+#: Source/Evac/Private/UI/Frontend/EvacLobbyScreenWidget.cpp(29)
+msgctxt "EvacMenu,GetReady"
+msgid "Press when ready"
+msgstr "Нажмите, когда готовы"
+
+#. Key:	ReadyDone
+#. SourceLocation:	Source/Evac/Private/UI/Frontend/EvacLobbyScreenWidget.cpp(290)
+#: Source/Evac/Private/UI/Frontend/EvacLobbyScreenWidget.cpp(290)
+msgctxt "EvacMenu,ReadyDone"
+msgid "You are ready"
+msgstr "Вы готовы"
+
+#. Key:	WaitHostReady
+#. SourceLocation:	Source/Evac/Private/UI/Frontend/EvacLobbyScreenWidget.cpp(307)
+#: Source/Evac/Private/UI/Frontend/EvacLobbyScreenWidget.cpp(307)
+msgctxt "EvacMenu,WaitHostReady"
+msgid "Waiting for the host to start the game. Press again if you are not ready."
+msgstr "Ждём, когда хозяин начнёт игру. Нажмите ещё раз, если вы не готовы."
+
+#. Key:	WaitHost
+#. SourceLocation:	Source/Evac/Private/UI/Frontend/EvacLobbyScreenWidget.cpp(308)
+#: Source/Evac/Private/UI/Frontend/EvacLobbyScreenWidget.cpp(308)
+msgctxt "EvacMenu,WaitHost"
+msgid "The host can start the game only after you press the button."
+msgstr "Хозяин сможет начать игру, только когда вы нажмёте эту кнопку."
+
+#. Key:	Alone
+#. SourceLocation:	Source/Evac/Private/UI/Frontend/EvacLobbyScreenWidget.cpp(312)
+#: Source/Evac/Private/UI/Frontend/EvacLobbyScreenWidget.cpp(312)
+msgctxt "EvacMenu,Alone"
+msgid "Alone: a bot plays the other survivor. Your friend joins at your address, port {0}."
+msgstr "Вы один: за второго играет бот. Друг подключается по вашему адресу, порт {0}."
+
+#. Key:	AllReady
+#. SourceLocation:	Source/Evac/Private/UI/Frontend/EvacLobbyScreenWidget.cpp(316)
+#: Source/Evac/Private/UI/Frontend/EvacLobbyScreenWidget.cpp(316)
+msgctxt "EvacMenu,AllReady"
+msgid "Everyone is ready."
+msgstr "Все готовы."
+
+#. Key:	WaitReady
+#. SourceLocation:	Source/Evac/Private/UI/Frontend/EvacLobbyScreenWidget.cpp(317)
+#: Source/Evac/Private/UI/Frontend/EvacLobbyScreenWidget.cpp(317)
+msgctxt "EvacMenu,WaitReady"
+msgid "Waiting for the other player to get ready."
+msgstr "Ждём, когда второй игрок будет готов."
+
+#. Key:	Start
+#. SourceLocation:	Source/Evac/Private/UI/Frontend/EvacLobbyScreenWidget.cpp(33)
+#: Source/Evac/Private/UI/Frontend/EvacLobbyScreenWidget.cpp(33)
+msgctxt "EvacMenu,Start"
+msgid "Start game"
+msgstr "Начать игру"
+
+#. Key:	NotReady
+#. SourceLocation:	Source/Evac/Private/UI/Frontend/EvacLobbyScreenWidget.cpp(94)
+#: Source/Evac/Private/UI/Frontend/EvacLobbyScreenWidget.cpp(94)
+msgctxt "EvacMenu,NotReady"
+msgid "Not ready"
+msgstr "Не готов"
+
+#. Key:	Ready
+#. SourceLocation:	Source/Evac/Private/UI/Frontend/EvacLobbyScreenWidget.cpp(94)
+#: Source/Evac/Private/UI/Frontend/EvacLobbyScreenWidget.cpp(94)
+msgctxt "EvacMenu,Ready"
+msgid "Ready"
+msgstr "Готов"
+
+#. Key:	Host
+#. SourceLocation:	Source/Evac/Private/UI/Frontend/EvacMainMenuScreenWidget.cpp(47)
+#: Source/Evac/Private/UI/Frontend/EvacMainMenuScreenWidget.cpp(47)
+msgctxt "EvacMenu,Host"
+msgid "Host a game"
+msgstr "Создать игру"
+
+#. Key:	Settings
+#. SourceLocation:	Source/Evac/Private/UI/Frontend/EvacMainMenuScreenWidget.cpp(53)
+#: Source/Evac/Private/UI/Frontend/EvacMainMenuScreenWidget.cpp(53)
+msgctxt "EvacMenu,Settings"
+msgid "Settings"
+msgstr "Настройки"
+
+#. Key:	Quit
+#. SourceLocation:	Source/Evac/Private/UI/Frontend/EvacMainMenuScreenWidget.cpp(56)
+#: Source/Evac/Private/UI/Frontend/EvacMainMenuScreenWidget.cpp(56)
+msgctxt "EvacMenu,Quit"
+msgid "Quit"
+msgstr "Выход"
+
+#. Key:	Sensitivity
+#. SourceLocation:	Source/Evac/Private/UI/Frontend/EvacSettingsScreenWidget.cpp(131)
+#: Source/Evac/Private/UI/Frontend/EvacSettingsScreenWidget.cpp(131)
+msgctxt "EvacMenu,Sensitivity"
+msgid "Mouse sensitivity"
+msgstr "Скорость мыши"
+
+#. Key:	Volume
+#. SourceLocation:	Source/Evac/Private/UI/Frontend/EvacSettingsScreenWidget.cpp(139)
+#: Source/Evac/Private/UI/Frontend/EvacSettingsScreenWidget.cpp(139)
+msgctxt "EvacMenu,Volume"
+msgid "Volume"
+msgstr "Громкость"
+
+#. Key:	KeepVideo
+#. SourceLocation:	Source/Evac/Private/UI/Frontend/EvacSettingsScreenWidget.cpp(204)
+#: Source/Evac/Private/UI/Frontend/EvacSettingsScreenWidget.cpp(204)
+msgctxt "EvacMenu,KeepVideo"
+msgid "Keep the screen settings ({0})"
+msgstr "Оставить настройки экрана ({0})"
+
+#. Key:	Apply
+#. SourceLocation:	Source/Evac/Private/UI/Frontend/EvacSettingsScreenWidget.cpp(208)
+#: Source/Evac/Private/UI/Frontend/EvacSettingsScreenWidget.cpp(208)
+msgctxt "EvacMenu,Apply"
+msgid "Apply the screen settings"
+msgstr "Применить настройки экрана"
+
+#. Key:	Percent
+#. SourceLocation:	Source/Evac/Private/UI/Frontend/EvacSettingsScreenWidget.cpp(225)
+#: Source/Evac/Private/UI/Frontend/EvacSettingsScreenWidget.cpp(225)
+msgctxt "EvacMenu,Percent"
+msgid "{0}%"
+msgstr "{0}%"
+
+#. Key:	ResolutionValue
+#. SourceLocation:	Source/Evac/Private/UI/Frontend/EvacSettingsScreenWidget.cpp(234)
+#: Source/Evac/Private/UI/Frontend/EvacSettingsScreenWidget.cpp(234)
+msgctxt "EvacMenu,ResolutionValue"
+msgid "{0} x {1}"
+msgstr "{0} x {1}"
+
+#. Key:	Fullscreen
+#. SourceLocation:	Source/Evac/Private/UI/Frontend/EvacSettingsScreenWidget.cpp(37)
+#: Source/Evac/Private/UI/Frontend/EvacSettingsScreenWidget.cpp(37)
+msgctxt "EvacMenu,Fullscreen"
+msgid "Fullscreen"
+msgstr "Полный экран"
+
+#. Key:	Borderless
+#. SourceLocation:	Source/Evac/Private/UI/Frontend/EvacSettingsScreenWidget.cpp(39)
+#: Source/Evac/Private/UI/Frontend/EvacSettingsScreenWidget.cpp(39)
+msgctxt "EvacMenu,Borderless"
+msgid "Borderless"
+msgstr "Без рамки"
+
+#. Key:	Windowed
+#. SourceLocation:	Source/Evac/Private/UI/Frontend/EvacSettingsScreenWidget.cpp(41)
+#: Source/Evac/Private/UI/Frontend/EvacSettingsScreenWidget.cpp(41)
+msgctxt "EvacMenu,Windowed"
+msgid "Windowed"
+msgstr "В окне"
+
+#. Key:	DownHint
+#. SourceLocation:	Source/Evac/Private/UI/Game/EvacDownOverlayWidget.h(57)
+#: Source/Evac/Private/UI/Game/EvacDownOverlayWidget.h(57)
+msgctxt "EvacHUD,DownHint"
+msgid "Wait for your teammate"
+msgstr "Ждите напарника"
+
+#. Key:	BeingLiftedHint
+#. SourceLocation:	Source/Evac/Private/UI/Game/EvacDownOverlayWidget.h(60)
+#: Source/Evac/Private/UI/Game/EvacDownOverlayWidget.h(60)
+msgctxt "EvacHUD,BeingLiftedHint"
+msgid "Your teammate is lifting you"
+msgstr "Напарник вас поднимает"
+
+#. Key:	Hold
+#. SourceLocation:	Source/Evac/Private/UI/Game/EvacInteractionPromptWidget.h(107)
+#: Source/Evac/Private/UI/Game/EvacInteractionPromptWidget.h(107)
+msgctxt "EvacPrompt,Hold"
+msgid "Hold"
+msgstr "Держать"
+
+#. Key:	Press
+#. SourceLocation:	Source/Evac/Private/UI/Game/EvacInteractionPromptWidget.h(110)
+#: Source/Evac/Private/UI/Game/EvacInteractionPromptWidget.h(110)
+msgctxt "EvacPrompt,Press"
+msgid "Press"
+msgstr "Нажать"
+
+#. Key:	Meters
+#. SourceLocation:	Source/Evac/Private/UI/Game/EvacMarkerWidget.cpp(31)
+#: Source/Evac/Private/UI/Game/EvacMarkerWidget.cpp(31)
+msgctxt "EvacHUD,Meters"
+msgid "{0} m"
+msgstr "{0} м"
+
+#. Key:	LeaveGame
+#. SourceLocation:	Source/Evac/Private/UI/Game/EvacPauseScreenWidget.cpp(106)
+#: Source/Evac/Private/UI/Game/EvacPauseScreenWidget.cpp(106)
+msgctxt "EvacMenu,LeaveGame"
+msgid "Main menu"
+msgstr "Главное меню"
+
+#. Key:	Resume
+#. SourceLocation:	Source/Evac/Private/UI/Game/EvacPauseScreenWidget.cpp(87)
+#: Source/Evac/Private/UI/Game/EvacPauseScreenWidget.cpp(87)
+msgctxt "EvacMenu,Resume"
+msgid "Resume"
+msgstr "Продолжить"
+
+#. Key:	CardAccuracy
+#. SourceLocation:	Source/Evac/Private/UI/Game/EvacResultCardWidget.cpp(31)
+#: Source/Evac/Private/UI/Game/EvacResultCardWidget.cpp(31)
+msgctxt "EvacResults,CardAccuracy"
+msgid "{0}%"
+msgstr "{0}%"
+
+#. Key:	ToMenu
+#. SourceLocation:	Source/Evac/Private/UI/Game/EvacResultsWidget.cpp(33)
+#: Source/Evac/Private/UI/Game/EvacResultsWidget.cpp(33)
+msgctxt "EvacResults,ToMenu"
+msgid "Main menu"
+msgstr "Главное меню"
+
+#. Key:	ExitTooFast
+#. SourceLocation:	Source/Evac/Private/Vehicle/EvacVehicleSeatsComponent.cpp(186)
+#: Source/Evac/Private/Vehicle/EvacVehicleSeatsComponent.cpp(186)
+msgctxt "EvacVehicle,ExitTooFast"
+msgid "Stop to get out"
+msgstr "Остановитесь, чтобы выйти"
+
+#. Key:	ExitNoRoom
+#. SourceLocation:	Source/Evac/Private/Vehicle/EvacVehicleSeatsComponent.cpp(193)
+#: Source/Evac/Private/Vehicle/EvacVehicleSeatsComponent.cpp(193)
+msgctxt "EvacVehicle,ExitNoRoom"
+msgid "No room to get out"
+msgstr "Здесь не выйти: нет места"
+

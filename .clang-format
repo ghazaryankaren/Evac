@@ -1,0 +1,34 @@
+# Epic's layout. Needs clang-format 19, the one that comes with Visual Studio 2022.
+# Column limit 0: the author decides where a statement is wrapped, for example a condition with one part on each line, a table
+# with one entry on each line. No line is longer than 140 columns.
+Language: Cpp
+BasedOnStyle: LLVM
+Standard: c++20
+ColumnLimit: 0
+LineEnding: LF
+InsertNewlineAtEOF: true
+UseTab: ForContinuationAndIndentation
+TabWidth: 4
+IndentWidth: 4
+AccessModifierOffset: -4
+NamespaceIndentation: All
+LambdaBodyIndentation: OuterScope
+BreakBeforeBraces: Allman
+Cpp11BracedListStyle: false
+PointerAlignment: Left
+AlignAfterOpenBracket: DontAlign
+AlignOperands: DontAlign
+AlignEscapedNewlines: DontAlign
+AlignTrailingComments:
+  Kind: Leave
+AllowShortCaseLabelsOnASingleLine: true
+AllowShortFunctionsOnASingleLine: None
+AllowShortLambdasOnASingleLine: Empty
+BreakBeforeBinaryOperators: NonAssignment
+BreakConstructorInitializers: BeforeComma
+BreakTemplateDeclarations: Yes
+EmptyLineBeforeAccessModifier: Always
+FixNamespaceComments: false
+ReflowComments: false
+SortIncludes: Never
+SortUsingDeclarations: false
